@@ -1,9 +1,9 @@
 {
-    "temperature": 16.6,
-    "humidity": 97,
+    "temperature": 18.6,
+    "humidity": 82,
     "status_code": 2,
     "rain": 0.0,
-    "is_day": 0,
-    "last_updated": "2026-12-19 16:43:47",
+    "is_day": 1,
+    "last_updated": "2026-12-19 20:59:37",
     "location": "Sydney"
 }
